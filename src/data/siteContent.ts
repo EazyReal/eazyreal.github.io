@@ -89,9 +89,9 @@ export const links = {
 
 const pageLastUpdated = {
   coursework: "2026-06-18",
-  experience: "2026-11-25",
-  home: "2026-11-25",
-  oss: "2026-11-25",
+  experience: "2026-12-30",
+  home: "2026-12-30",
+  oss: "2026-12-30",
   projects: "2026-06-17",
   socials: "2026-06-18",
   writing: "2026-06-18",
@@ -183,7 +183,7 @@ export const vmaxSystem: RichText = [
   "I developed the core training system end-to-end: configuration system that makes experiments agent legible and reproducible, RL infrastructure orchestrating hundreds of GPUs, self-improving software-engineering task generators, and a rollout framework running agents in Harbor tasks on thousands of concurrent sandboxes.",
 ];
 
-export const ossPrSummary = "37 merged upstream PRs";
+export const ossPrSummary = "38 merged upstream PRs";
 
 export const vmaxOss: RichText = [
   "I am an ",
@@ -474,11 +474,11 @@ export const ossGroups = [
   {
     id: "skyrl",
     mergedPrCount: 1,
-    mergedPrsHref: "https://github.com/NovaSky-AI/SkyRL/pulls?q=is:pr+is:merged+author:EazyReal",
+    mergedPrsHref: "https://github.com/skyrl-project/SkyRL/pulls?q=is:pr+is:merged+author:EazyReal",
     name: "SkyRL",
     contributions: [
       {
-        href: "https://github.com/NovaSky-AI/SkyRL/pull/1821",
+        href: "https://github.com/skyrl-project/SkyRL/pull/1821",
         title: "Batched rollout metrics",
         description:
           "computed SkyRL Gym batched rollout metrics from truncated responses, matching the tokens returned for training.",
@@ -501,10 +501,16 @@ export const ossGroups = [
   },
   {
     id: "vllm",
-    mergedPrCount: 4,
+    mergedPrCount: 5,
     mergedPrsHref: "https://github.com/vllm-project/vllm/pulls?q=is:pr+is:merged+author:EazyReal",
     name: "vLLM",
     contributions: [
+      {
+        href: "https://github.com/vllm-project/vllm/pull/46310",
+        title: "Tokenizer-free stop-string rejection",
+        description:
+          "rejected stop strings across engine admission and OpenAI completion serving when no tokenizer is loaded (--skip-tokenizer-init / --tokens-only), preventing silent no-op stops.",
+      },
       {
         href: "https://github.com/vllm-project/vllm/pull/46314",
         title: "seed_oss streaming parser support",
